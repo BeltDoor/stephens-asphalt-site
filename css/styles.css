@@ -13,13 +13,13 @@
 
 :root {
   /* Colors */
-  --accent: #D19505;
-  --accent-hover: #b8830a;
+  --accent: #996d04;
+  --accent-hover: #8a6203;
   --accent-faint: rgba(209, 149, 5, 0.08);
   --dark: #1a1a1a;
   --text: #2d2d2d;
   --text-mid: #555;
-  --text-light: #888;
+  --text-light: #747474;
   --warm-white: #fdfcfa;
   --white: #ffffff;
   --border: #e6e2dd;
